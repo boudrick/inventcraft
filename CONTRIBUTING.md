@@ -28,7 +28,7 @@ very welcome.
 
 ```bash
 python -m venv .venv
-.venv\Scripts\python.exe -m pip install cadquery-ocp PySide6 numpy
+.venv\Scripts\python.exe -m pip install requirement.txt
 .venv\Scripts\python.exe inventcraft.py
 ```
 
@@ -42,7 +42,8 @@ imports Qt, and `inventcraft/ui` is the window around it.
 
 `inventcraft/mcp` is the server and `inventcraft/bridge` the layer it drives. Install the
 `mcp` SDK, run `python -m inventcraft.mcp --selftest`, and run the `mcp` suites with
-`testsun.py mcp`. A new tool needs a test in `tests/test_mcp_server.py` and a
+`tests
+un.py mcp`. A new tool needs a test in `tests/test_mcp_server.py` and a
 line in `docs/MCP.md`. Agent-level scenarios live in `tests/tier2`.
 
 ## Tests
